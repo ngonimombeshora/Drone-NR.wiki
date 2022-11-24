@@ -7,10 +7,14 @@ It is recommended to use the more convenient [RNDIS dial](https://www.waveshare.
 
 ### Installation
 
+'''bash
 wget https://www.waveshare.net/w/upload/1/1e/SIM820X_RNDIS.zip
+
 sudo apt-get install python3-pip
+
 sudo pip3 install pyserial
 sudo apt-get install unzip
 unzip SIM820X_RNDIS.zip
 sudo chmod 777 -R SIM820X_RNDIS.py
 sudo python3 SIM820X_RNDIS.py
+'''
