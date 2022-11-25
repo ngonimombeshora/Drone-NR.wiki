@@ -39,3 +39,4 @@ Antennas for the pi-hat and their usage are as follows, use the appropriate one 
 
 ![image](https://user-images.githubusercontent.com/48092966/203946348-feb56b25-b176-4143-8724-697afb25a018.png)
 
+Further information on the pi-hat can be found here: [Pi-Hat Documentation](https://www.waveshare.com/wiki/SIM8200EA-M2_5G_HAT#Overview)
