@@ -16,6 +16,8 @@ sudo chmod 777 -R SIM820X_RNDIS.py
 sudo python3 SIM820X_RNDIS.py
 ```
 
+Further information and documentation for the pi-hat can be found here. [Pi-Hat Documentation](https://www.waveshare.com/wiki/SIM8200EA-M2_5G_HAT#Overview)
+
 ### Running
 AT commands are used to access the pi-hat via terminal using AT commands.
 A generic python script has been configured for this. (SIM820X_RNDIS.py)
