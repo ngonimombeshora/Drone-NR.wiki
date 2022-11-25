@@ -32,4 +32,8 @@ Some useful commands are:
 * *Check internet connection: ``` AT+CPSI? ```
 * *Check if the APN corresponds to the operator of the SIM card: ``` AT+CGDCONT? ```
 * *Check operator access: `` AT+COPS? ```
-```
+
+Antennas for the pi-hat and their usage are as follows, use the appropriate one for your usage.
+
+![image](https://user-images.githubusercontent.com/48092966/203946348-feb56b25-b176-4143-8724-697afb25a018.png)
+
