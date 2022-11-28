@@ -4,6 +4,14 @@ For this project the Raspberry Pi 3B+ was used.
 It is recommended to use the more convenient [RNDIS dial](https://www.waveshare.net/wiki/SIM820X_RNDIS%E6%8B%A8%E5%8F%B7%E4%B8%8A%E7%BD%91)
     You can burn the latest [Raspberry Pi Raspbian system](), reconfigure NDIS dial-up. This as opposed to using Minicom in the terminal for AT commands.
 
+### Connection
+
+Connection of the hat to the pi is done via usb. 
+*Expect to see the following devices in ```ls/dev ```
+
+![image](https://user-images.githubusercontent.com/48092966/204292702-5c3c68a8-7114-44f9-8399-ca060b5f4ce6.png)
+
+
 ### Installation
 
 ```
@@ -13,6 +21,10 @@ sudo pip3 install pyserial
 sudo apt-get install unzip
 unzip SIM820X_RNDIS.zip
 sudo chmod 777 -R SIM820X_RNDIS.py
+```
+**To run:**
+
+```
 sudo python3 SIM820X_RNDIS.py
 ```
 
