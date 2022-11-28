@@ -2,7 +2,7 @@ The following 5G pi-hat was used: 5G pi-hat [SIM8200EA-M2 5G HAT](https://www.wa
 For this project the Raspberry Pi 3B+ was used.
 
 It is recommended to use the more convenient [RNDIS dial](https://www.waveshare.net/wiki/SIM820X_RNDIS%E6%8B%A8%E5%8F%B7%E4%B8%8A%E7%BD%91)
-    You can burn the latest [Raspberry Pi Raspbian system](), reconfigure NDIS dial-up. This as opposed to using Minicom in the terminal for AT commands.
+This as opposed to using Minicom in the terminal for AT commands.
 
 ### Connection
 
